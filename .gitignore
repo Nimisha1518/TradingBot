@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+logs/*.log
+!logs/submission_limit_order.log
+!logs/submission_market_order.log
+!logs/.gitkeep
+logs/test_after_env_change.log
+_submission_stage/
